@@ -718,7 +718,7 @@ impl GpuProfiler {
             None
         };
 
-        let pid = if cfg!(target_arch = "wasm32") {
+        let pid = if cfg!(target_family = "wasm") {
             0
         } else {
             std::process::id()
